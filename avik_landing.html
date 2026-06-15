@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Блок АВИК — локальная ИИ‑система для бизнеса</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:#050816; color:#f5f5f5; }
+    a { color:inherit; text-decoration:none; }
+
+    header, section, footer { max-width:960px; margin:0 auto; padding:24px 16px; }
+    header { padding-top:48px; padding-bottom:40px; }
+
+    h1 { font-size:2.6rem; margin:0 0 10px; letter-spacing:-0.5px; }
+    h2 { font-size:1.7rem; margin:0 0 12px; color:#e2e8f0; }
+    h3 { font-size:1.1rem; margin:20px 0 6px; color:#93c5fd; }
+    p  { line-height:1.65; margin:6px 0; color:#cbd5e1; }
+    ul { margin:6px 0 6px 20px; padding:0; }
+    li { margin:4px 0; color:#cbd5e1; line-height:1.5; }
+
+    .tagline { color:#7dd3fc; font-size:1.05rem; margin-bottom:28px; }
+
+    .badge-row { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:28px; }
+    .badge {
+      padding:4px 13px; border-radius:999px;
+      font-size:0.8rem; font-weight:500;
+      border:1px solid #1d4ed8; background:rgba(29,78,216,.15); color:#93c5fd;
+    }
+
+    .btn {
+      display:inline-block; padding:11px 22px; border-radius:999px;
+      font-size:0.95rem; font-weight:500; cursor:pointer; border:none;
+      transition: opacity .15s, transform .1s;
+    }
+    .btn:hover { opacity:.88; transform:translateY(-1px); }
+    .btn-primary  { background:#2563eb; color:#fff; }
+    .btn-outline  { background:transparent; color:#7dd3fc; border:1px solid #2563eb; }
+    .cta { display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+
+    .card {
+      border-radius:14px; border:1px solid #1e293b;
+      padding:20px 22px; margin-top:14px;
+      background:rgba(15,23,42,.9);
+    }
+
+    .grid-2 { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:14px; }
+    @media(max-width:600px){ .grid-2 { grid-template-columns:1fr; } }
+
+    .feature-card {
+      border-radius:12px; border:1px solid #1e293b;
+      padding:16px 18px; background:rgba(15,23,42,.85);
+    }
+    .feature-card h3 { margin-top:0; }
+
+    .pill-row { display:flex; flex-wrap:wrap; gap:8px; margin:10px 0; }
+    .pill {
+      padding:5px 13px; border-radius:999px;
+      font-size:0.82rem; border:1px solid #1d4ed8;
+      background:rgba(29,78,216,.12); color:#93c5fd;
+    }
+
+    .contact-row { display:flex; align-items:center; gap:10px; margin:10px 0; }
+    .contact-icon { width:34px; height:34px; border-radius:8px; background:#1e293b; display:flex; align-items:center; justify-content:center; font-size:1.1rem; flex-shrink:0; }
+    .contact-label { font-size:0.85rem; color:#64748b; }
+    .contact-val   { font-size:1rem; color:#f1f5f9; font-weight:500; }
+
+    .author-card { display:flex; gap:18px; align-items:flex-start; }
+    .avatar { width:52px; height:52px; border-radius:12px; background:linear-gradient(135deg,#1d4ed8,#7c3aed); display:flex; align-items:center; justify-content:center; font-size:1.4rem; font-weight:700; color:#fff; flex-shrink:0; }
+
+    hr { border:none; border-top:1px solid #1e293b; margin:32px 0; }
+
+    .highlight { color:#7dd3fc; }
+    .strong { color:#f1f5f9; font-weight:600; }
+
+    footer { font-size:0.88rem; color:#475569; padding-bottom:48px; }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="badge-row">
+    <span class="badge">🇷🇺 Локально · без облаков</span>
+    <span class="badge">Работает без интернета</span>
+    <span class="badge">Единовременная установка</span>
+  </div>
+  <h1>Блок <span class="highlight">АВИК</span></h1>
+  <p class="tagline">Локальная ИИ‑система для управления бизнесом.<br>Устанавливается один раз — работает годами. Без подписок и чужих серверов.</p>
+  <div class="cta">
+    <a href="#contact" class="btn btn-primary">Внедрить Блок АВИК</a>
+    <a href="#features" class="btn btn-outline">Что умеет система</a>
+  </div>
+</header>
+
+<!-- ПРОБЛЕМА -->
+<section id="problem">
+  <h2>Проблема облачных решений</h2>
+  <div class="card">
+    <p>Малый бизнес сегодня зависит от внешних сервисов:</p>
+    <ul>
+      <li>облака блокируются или недоступны в нужный момент;</li>
+      <li>подписки дорожают и навязывают лишний функционал;</li>
+      <li>данные уходят на чужие серверы — без вашего контроля;</li>
+      <li>интернет нестабилен, а учёт нужен всегда.</li>
+    </ul>
+    <p style="margin-top:12px">Бизнесу нужна <span class="strong">надёжная локальная система</span>, которая работает на своём компьютере и остаётся под полным контролем владельца.</p>
+  </div>
+</section>
+
+<!-- РЕШЕНИЕ -->
+<section id="solution">
+  <h2>Решение — Блок АВИК</h2>
+  <div class="card">
+    <p><span class="strong">Блок АВИК</span> — автономный модуль управления бизнесом. Устанавливается один раз на обычный ПК и работает годами.</p>
+    <ul>
+      <li>ведёт учёт товаров, продаж, расходов и налогов;</li>
+      <li>формирует ежедневные отчёты и ИИ‑сводки;</li>
+      <li>прогнозирует продажи и остатки;</li>
+      <li>предупреждает о рисках и аномалиях;</li>
+      <li>автоматизирует закупки и ритмы управления.</li>
+    </ul>
+    <p style="margin-top:12px">Все данные остаются у вас — <span class="highlight">без облаков, без подписок, без сторонних сервисов.</span></p>
+  </div>
+</section>
+
+<!-- ВОЗМОЖНОСТИ -->
+<section id="features">
+  <h2>Возможности</h2>
+  <div class="grid-2">
+    <div class="feature-card">
+      <h3>📦 Учёт</h3>
+      <ul>
+        <li>товары и категории</li>
+        <li>продажи и выручка</li>
+        <li>закупки и поставщики</li>
+        <li>расходы и налоги</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h3>📊 Отчёты</h3>
+      <ul>
+        <li>ежедневные и недельные сводки</li>
+        <li>месячные отчёты по прибыли</li>
+        <li>ИИ‑объяснение цифр простым языком</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h3>📈 Аналитика</h3>
+      <ul>
+        <li>динамика продаж и прибыли</li>
+        <li>ABC/XYZ‑анализ ассортимента</li>
+        <li>прогноз остатков и налоговой нагрузки</li>
+      </ul>
+    </div>
+    <div class="feature-card">
+      <h3>⚙️ Автоматизация</h3>
+      <ul>
+        <li>рекомендации по закупкам</li>
+        <li>напоминания и ритмы управления</li>
+        <li>предупреждения о рисках</li>
+      </ul>
+    </div>
+    <div class="feature-card" style="grid-column:1/-1">
+      <h3>🤖 ИИ‑интерфейс</h3>
+      <ul>
+        <li>ответы на вопросы по данным бизнеса</li>
+        <li>объяснение причин изменений</li>
+        <li>предложения по оптимизации</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ПОЧЕМУ ЛОКАЛЬНО -->
+<section id="local">
+  <h2>Почему локально — стратегически сильнее</h2>
+  <div class="card">
+    <div class="pill-row">
+      <span class="pill">Полный контроль над данными</span>
+      <span class="pill">Единовременная установка</span>
+      <span class="pill">Работа без интернета</span>
+      <span class="pill">Мини‑облако у вас дома</span>
+    </div>
+    <p><span class="strong">Полный контроль.</span> Все данные хранятся на вашем компьютере. Никаких утечек, блокировок и внешних рисков.</p>
+    <p><span class="strong">Единовременная установка.</span> Без ежемесячных платежей. Настроил — работает.</p>
+    <p><span class="strong">Без интернета.</span> Даже при отключении сети система считает, анализирует и выдаёт отчёты.</p>
+    <p><span class="strong">Мини‑облако у вас дома.</span> Ваш личный сервер, аналитик и ассистент в одном модуле.</p>
+  </div>
+</section>
+
+<!-- ДЛЯ КОГО -->
+<section id="for">
+  <h2>Для кого подходит</h2>
+  <div class="card">
+    <ul>
+      <li>магазины и точки продаж</li>
+      <li>кофейни и небольшие заведения</li>
+      <li>салоны, мастерские, сервисные центры</li>
+      <li>небольшие производства</li>
+      <li>частные предприниматели</li>
+    </ul>
+  </div>
+</section>
+
+<!-- АВТОР -->
+<section id="author">
+  <h2>Создатель системы</h2>
+  <div class="card">
+    <div class="author-card">
+      <div class="avatar">A</div>
+      <div>
+        <p class="strong" style="font-size:1.1rem;margin:0 0 4px">AVik · Андрей</p>
+        <p style="margin:0 0 8px;color:#64748b;font-size:0.9rem">Создатель локальной ИИ‑системы «Блок АВИК»</p>
+        <p>Специалист по автоматизации и работе с данными. Внедряю локальные ИИ‑решения для малого бизнеса — без облаков, без подписок, под полным контролем владельца.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+<section id="contact">
+  <h2>Контакты и внедрение</h2>
+  <p>Готов внедрить Блок АВИК в ваш бизнес и настроить локальный контур управления.</p>
+
+  <div class="card" style="margin-top:16px">
+    <div class="contact-row">
+      <div class="contact-icon">📞</div>
+      <div>
+        <div class="contact-label">Телефон (Россия)</div>
+        <div class="contact-val"><a href="tel:+79089653022">+7 908 965-30-22</a></div>
+      </div>
+    </div>
+    <div class="contact-row">
+      <div class="contact-icon">💬</div>
+      <div>
+        <div class="contact-label">Мессенджер МАКС</div>
+        <div class="contact-val">+7 908 965-30-22</div>
+      </div>
+    </div>
+    <div class="contact-row">
+      <div class="contact-icon">✉️</div>
+      <div>
+        <div class="contact-label">Email</div>
+        <div class="contact-val"><a href="mailto:andreyvik96@gmail.com">andreyvik96@gmail.com</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cta" style="margin-top:20px">
+    <a href="mailto:andreyvik96@gmail.com?subject=Блок АВИК — внедрение" class="btn btn-primary">Написать по email</a>
+    <a href="tel:+79089653022" class="btn btn-outline">Позвонить</a>
+  </div>
+</section>
+
+<footer>
+  <hr />
+  <p>© 2026 AVik · Блок АВИК — локальная ИИ‑система для управления бизнесом.</p>
+  <p>Единовременная установка — и система работает годами. Без облаков. Без подписок.</p>
+</footer>
+
+</body>
+</html>
